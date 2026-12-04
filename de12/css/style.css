@@ -52,3 +52,107 @@ span.blackback{
     color: #efefef;
 }
 
+/* ========== home page ========== */
+html:has(body > logotohome) {
+    min-height: 100%;
+    background: #e9e9e9;
+}
+
+body:has(> logotohome) {
+    box-sizing: border-box;
+    width: calc(100% - 40px);
+    max-width: 880px;
+    min-height: calc(100vh - 80px);
+    margin: 40px auto;
+    padding: 36px 64px 56px;
+    color: #222;
+    background: #fff;
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.08);
+}
+
+body:has(> logotohome) logotohome {
+    display: block;
+    margin-bottom: 32px;
+}
+
+body:has(> logotohome) logotohome img {
+    display: block;
+    width: 58px;
+    height: 58px;
+    border-radius: 0;
+    object-fit: contain;
+    filter: grayscale(100%);
+}
+
+body:has(> logotohome) h1 {
+    margin: 0 0 48px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #222;
+    font-family: 'Raleway', 'M PLUS Rounded 1c', sans-serif;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    line-height: 1.35;
+}
+
+body:has(> logotohome) h2 {
+    margin: 0 0 12px;
+    padding-left: 14px;
+    border-left: 3px solid #222;
+    color: #555;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+body:has(> logotohome) ol {
+    margin: 0 0 40px;
+    padding: 0;
+    list-style: none;
+}
+
+body:has(> logotohome) li {
+    border-bottom: 1px solid #e5e5e5;
+}
+
+body:has(> logotohome) li a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 54px;
+    padding: 0 8px;
+    color: #333;
+    text-decoration: none;
+    transition: color 160ms ease, padding 160ms ease;
+}
+
+body:has(> logotohome) li a::after {
+    content: '→';
+    color: #888;
+    font-size: 1.1rem;
+    transition: transform 160ms ease;
+}
+
+body:has(> logotohome) li a:hover {
+    padding-right: 2px;
+    padding-left: 14px;
+    color: #000;
+}
+
+body:has(> logotohome) li a:hover::after {
+    transform: translateX(4px);
+}
+
+@media (max-width: 600px) {
+    body:has(> logotohome) {
+        width: calc(100% - 24px);
+        min-height: calc(100vh - 24px);
+        margin: 12px auto;
+        padding: 28px 24px 40px;
+    }
+
+    body:has(> logotohome) h1 {
+        margin-bottom: 36px;
+    }
+}
+
